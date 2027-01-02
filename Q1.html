@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #eeeeee;
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card {
+            width: 720px;
+            background-color: #ffffff;
+            padding: 50px 35px 35px;
+            text-align: center;
+            border-radius: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        .profile {
+            width: 250px;
+            height: 250px;
+            background-color: #dddddd;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto 40px;
+            color: #999999;
+            font-size: 20px;
+        }
+
+        h1 {
+            color: #2457b5;
+            font-size: 38px;
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            color: #777777;
+            font-size: 27px;
+            font-weight: normal;
+            margin-bottom: 20px;
+        }
+
+        p {
+            color: #666666;
+            font-size: 25px;
+            line-height: 1.4;
+            margin-bottom: 25px;
+        }
+
+        button {
+            background-color: #1648c5;
+            color: white;
+            border: none;
+            padding: 17px 35px;
+            font-size: 20px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #003399;
+        }
+
+        @media (max-width: 600px) {
+            .card {
+                width: 90%;
+                padding: 35px 20px;
+            }
+
+            .profile {
+                width: 150px;
+                height: 150px;
+            }
+
+            h1 {
+                font-size: 27px;
+            }
+
+            p {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+
+        <div class="profile">
+            120 x 120
+        </div>
+
+        <h1>Harshit Singh</h1>
+
+        <h2>B.Tech Student</h2>
+
+        <p>
+            I am a student interested in programming
+            <br>
+            and web development.
+        </p>
+
+        <button>Contact Me</button>
+
+    </div>
+
+</body>
+</html>

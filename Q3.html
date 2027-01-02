@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X.A.Z Online Shopping</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #e9ebf8;
+            padding: 25px;
+        }
+
+        .container {
+            max-width: 1050px;
+            margin: auto;
+            background-color: white;
+            padding: 35px 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+        }
+
+        header {
+            font-size: 28px;
+            color: #24466c;
+            font-weight: bold;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #ddd;
+            margin-bottom: 60px;
+        }
+
+        .product {
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            gap: 45px;
+        }
+
+        .product-image {
+            width: 48%;
+            border: 2px solid #eee;
+            padding: 10px;
+            border-radius: 12px;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 330px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .product-details {
+            width: 45%;
+        }
+
+        .product-details h1 {
+            font-size: 32px;
+            margin-bottom: 20px;
+            color: #222;
+        }
+
+        .features {
+            color: #777;
+            line-height: 2;
+            font-size: 16px;
+            margin-bottom: 25px;
+        }
+
+        .rating {
+            display: inline-block;
+            background-color: #3283c7;
+            color: white;
+            padding: 8px 12px;
+            border-radius: 6px;
+            margin-bottom: 35px;
+        }
+
+        .discount {
+            color: #3376a8;
+            font-size: 21px;
+            margin-bottom: 35px;
+        }
+
+        .price {
+            font-size: 34px;
+            font-weight: bold;
+            margin-bottom: 45px;
+        }
+
+        .old-price {
+            font-size: 16px;
+            color: #888;
+            text-decoration: line-through;
+            font-weight: normal;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        button {
+            border: none;
+            padding: 15px 22px;
+            border-radius: 7px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .buy {
+            background-color: #2875cc;
+            color: white;
+        }
+
+        .cart {
+            background-color: #e9edf9;
+            color: #52647c;
+        }
+
+        button:hover {
+            transform: translateY(-3px);
+            opacity: 0.85;
+        }
+
+        #message {
+            margin-top: 20px;
+            color: #2875cc;
+            font-weight: bold;
+        }
+
+        @media (max-width: 700px) {
+            body {
+                padding: 12px;
+            }
+
+            .container {
+                padding: 22px 18px;
+            }
+
+            header {
+                font-size: 23px;
+                margin-bottom: 30px;
+            }
+
+            .product {
+                flex-direction: column;
+                gap: 25px;
+            }
+
+            .product-image,
+            .product-details {
+                width: 100%;
+            }
+
+            .product-image img {
+                height: 250px;
+            }
+
+            .product-details h1 {
+                font-size: 25px;
+            }
+
+            .price {
+                margin-bottom: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            X.A.Z | Online Shopping
+        </header>
+
+        <div class="product">
+
+            <div class="product-image">
+                <img
+                    src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=900"
+                    alt="Apple MacBook Pro M1">
+            </div>
+
+            <div class="product-details">
+
+                <h1>APPLE MacBook Pro M1</h1>
+
+                <div class="features">
+                    8 GB RAM / 512 GB SSD<br>
+                    Apple M1 Chip<br>
+                    13.3 inch Display<br>
+                    macOS Operating System<br>
+                    Space Grey Colour
+                </div>
+
+                <div class="rating">
+                    4.5 ★ (250 Reviews)
+                </div>
+
+                <div class="discount">
+                    <b>43% OFF</b>
+                </div>
+
+                <div class="price">
+                    $2100
+                    <span class="old-price">$3650</span>
+                </div>
+
+                <div class="buttons">
+
+                    <button class="buy" onclick="buyNow()">
+                        Buy Now →
+                    </button>
+
+                    <button class="cart" onclick="addToCart()">
+                        Add to Cart 🛒
+                    </button>
+
+                </div>
+
+                <p id="message"></p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script>
+
+        let cartCount = 0;
+
+        function addToCart() {
+            cartCount++;
+
+            document.getElementById("message").innerHTML =
+                "Product added to cart! 🛒 Total Items: " + cartCount;
+        }
+
+        function buyNow() {
+            document.getElementById("message").innerHTML =
+                "Thank you! Your product is ready to buy. 😊";
+        }
+
+    </script>
+
+</body>
+</html>

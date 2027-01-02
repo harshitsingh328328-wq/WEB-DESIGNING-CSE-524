@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopSmart - Online Shopping</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f9;
+        }
+
+        /* Top Header */
+        .top-header {
+            background-color: #123456;
+            color: white;
+            padding: 22px;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .description {
+            padding: 22px;
+            font-size: 18px;
+            background-color: #f1f3f7;
+        }
+
+        /* Main Navbar */
+        .navbar {
+            background-color: #1c344f;
+            color: white;
+            padding: 18px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .search-box input {
+            padding: 15px;
+            width: 320px;
+            border: none;
+            border-radius: 7px;
+            font-size: 16px;
+        }
+
+        .cart {
+            font-size: 22px;
+        }
+
+        /* Navigation Links */
+        .nav-links {
+            background-color: #285b80;
+            padding: 18px;
+            text-align: center;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 19px;
+            margin: 0 20px;
+        }
+
+        .nav-links a:hover {
+            color: orange;
+        }
+
+        /* Hero Section */
+        .hero {
+            background-color: #dcecf7;
+            min-height: 410px;
+            padding: 90px 4%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .hero-content h1 {
+            color: #123456;
+            font-size: 52px;
+            line-height: 1.2;
+            margin-bottom: 30px;
+        }
+
+        .hero-content p {
+            color: #667788;
+            font-size: 21px;
+            margin-bottom: 25px;
+        }
+
+        .hero-content button {
+            background-color: orange;
+            color: white;
+            border: none;
+            padding: 16px 30px;
+            border-radius: 7px;
+            font-size: 17px;
+            cursor: pointer;
+        }
+
+        .hero-content button:hover {
+            background-color: #e69500;
+        }
+
+        .hero-image {
+            font-size: 75px;
+            display: flex;
+            gap: 25px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+
+            .navbar {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .search-box input {
+                width: 100%;
+            }
+
+            .nav-links a {
+                display: inline-block;
+                margin: 10px;
+                font-size: 16px;
+            }
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                padding: 60px 20px;
+                gap: 40px;
+            }
+
+            .hero-content h1 {
+                font-size: 38px;
+            }
+
+            .hero-image {
+                font-size: 45px;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="top-header">
+        ShopSmart
+    </header>
+
+    <div class="description">
+        A responsive online shopping navigation layout.
+    </div>
+
+    <div class="navbar">
+
+        <div class="logo">
+            🛍️ ShopSmart
+        </div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search products...">
+        </div>
+
+        <div class="cart">
+            🛒 Cart | ♡
+        </div>
+
+    </div>
+
+    <nav class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">Products</a>
+        <a href="#">Categories</a>
+        <a href="#">About Us</a>
+        <a href="#">Contact Us</a>
+    </nav>
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>
+                Shop Smart.<br>
+                Live Better.
+            </h1>
+
+            <p>
+                Discover products for everyday life.
+            </p>
+
+            <button onclick="alert('Welcome to ShopSmart!')">
+                Shop Now
+            </button>
+
+        </div>
+
+        <div class="hero-image">
+            🛍️ 🛍️ 🛍️
+        </div>
+
+    </section>
+
+</body>
+</html>
